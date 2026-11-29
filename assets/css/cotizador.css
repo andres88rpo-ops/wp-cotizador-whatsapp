@@ -1,0 +1,111 @@
+.wpcw-card {
+  --wpcw-accent: #143D2B;
+  max-width: 520px;
+  margin: 20px auto;
+  background: #ffffff;
+  border: 1px solid #e2e8e3;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #1c2822;
+}
+
+.wpcw-header h3 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  color: var(--wpcw-accent);
+}
+
+.wpcw-header p {
+  margin: 0 0 16px;
+  font-size: 14px;
+  color: #5b6b63;
+}
+
+.wpcw-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.wpcw-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid #dce5df;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.wpcw-item:hover {
+  border-color: var(--wpcw-accent);
+  background: #f6faf7;
+}
+
+.wpcw-item-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.wpcw-price {
+  color: var(--wpcw-accent);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.wpcw-client {
+  margin-bottom: 16px;
+}
+
+.wpcw-nombre {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #cfd9d2;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.wpcw-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid #e6ece8;
+}
+
+.wpcw-total-box span {
+  display: block;
+  font-size: 12px;
+  color: #5b6b63;
+}
+
+.wpcw-total {
+  font-size: 22px;
+  color: var(--wpcw-accent);
+}
+
+.wpcw-send-btn {
+  background: var(--wpcw-accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 11px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.wpcw-send-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
