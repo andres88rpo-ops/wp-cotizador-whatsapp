@@ -19,6 +19,12 @@ Plugin ligero para WordPress que permite insertar una **calculadora interactiva 
 
 ---
 
+## 📸 Vista en vivo (WordPress)
+
+![Cotizador WhatsApp en WordPress](assets/demo-cotizador.png)
+
+---
+
 ## 🚀 Instalación rápida
 
 1. Descarga el archivo `wp-cotizador-whatsapp.zip` (o comprime la carpeta `wp-cotizador-whatsapp`).
